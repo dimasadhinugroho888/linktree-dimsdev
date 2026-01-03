@@ -1,0 +1,79 @@
+:root {
+  --bg: #0b0f19;
+  --card: #161c36;
+  --text: #ffffff;
+  --accent: #7c5cff;
+}
+
+body.light {
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --text: #111;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 420px;
+  padding: 40px 20px;
+}
+
+.theme-toggle {
+  text-align: right;
+}
+
+.theme-toggle button {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: var(--text);
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.profile h1 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.profile p {
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+.links {
+  margin-top: 30px;
+}
+
+.link-card {
+  display: block;
+  background: var(--card);
+  color: var(--text);
+  text-decoration: none;
+  padding: 15px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.link-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(124,92,255,0.4);
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 13px;
+  opacity: 0.6;
+}
